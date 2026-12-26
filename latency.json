@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-26T06:30:57Z",
+  "generated_at": "2026-12-26T07:01:03Z",
   "runner": "ubuntu-latest (GitHub 海外 runner, Azure 美/欧)",
   "sample": false,
   "note": "本结果由 GitHub Actions 海外 runner 实测（连通性探针：不带 apikey、不获取实际行情数据，仅测往返延迟与超时率），用于核验『海外跨洋访问国内东财 mkapi2 是否 ReadTimeout』",
   "endpoints": [
     {
       "name": "claw/query (行情/基本面)",
-      "ok": 9,
+      "ok": 10,
       "n": 10,
-      "min_ms": 685,
-      "avg_ms": 5455,
-      "max_ms": 30000
+      "min_ms": 765,
+      "avg_ms": 2271,
+      "max_ms": 6095
     },
     {
       "name": "claw/news-search (资讯)",
       "ok": 10,
       "n": 10,
-      "min_ms": 687,
-      "avg_ms": 1518,
-      "max_ms": 2734
+      "min_ms": 762,
+      "avg_ms": 1731,
+      "max_ms": 3343
     },
     {
       "name": "claw/stock-screen (选股)",
       "ok": 10,
       "n": 10,
-      "min_ms": 685,
-      "avg_ms": 1651,
-      "max_ms": 3517
+      "min_ms": 765,
+      "avg_ms": 1831,
+      "max_ms": 5914
     }
   ]
 }
